@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Контакти кафе Macmillan — адреса, телефон, email, години роботи та форма зворотного зв'язку. Зв'яжіться з нами будь-яким зручним способом.">
+  <title>Macmillan — Контакти</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Macmillan</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Відкрити меню">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Головна</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">Про бренд</a></li>
+        <li class="nav-item"><a class="nav-link" href="menu.html">Меню</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contacts.html">Контакти</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+  <section class="section-cream text-center" aria-labelledby="contacts-heading">
+    <div class="container">
+      <h1 id="contacts-heading" class="section-title">Контакти</h1>
+      <p style="color:#5a4030; font-size:0.95rem;">Зв'яжіться з нами будь-яким зручним способом</p>
+    </div>
+  </section>
+
+  <section class="section-cream pt-0" aria-label="Контактна інформація та карта">
+    <div class="container">
+      <div class="row g-4">
+
+        <div class="col-lg-4">
+          <div class="contact-info-card">
+            <h2 class="section-title" style="font-size:1.2rem;">Контактна інформація</h2>
+            <p><strong>Адреса</strong><br>вул. Андріївський узвіз, 22 Сарни, 04070</p>
+            <p><strong>Телефон</strong><br><a href="tel:+380441234567" class="phone-link">+38 (044) 123-45-67</a></p>
+            <p><strong>Email</strong><br>hello@macmillan-cafe.ua</p>
+            <p><strong>Години роботи</strong><br>
+              Пн — Пт: 08:00 – 21:00<br>
+              Субота: 09:00 – 22:00<br>
+              Неділя: 09:00 – 20:00<br>
+              Свята: 10:00 – 20:00
+            </p>
+          </div>
+
+          <div class="social-card mt-3">
+            <h3>Ми в соцмережах</h3>
+            <div>
+              <a href="#" class="social-icon" aria-label="Facebook">f</a>
+              <a href="#" class="social-icon" aria-label="Instagram">in</a>
+              <a href="#" class="social-icon" aria-label="Threads">th</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-8">
+          <div class="map-placeholder">
+            <iframe
+              src="https://www.openstreetmap.org/export/embed.html?bbox=26.5,51.3,26.7,51.4&layer=mapnik"
+              title="Карта розташування кафе Macmillan"
+              loading="lazy"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-form-section" aria-labelledby="form-heading">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <h2 id="form-heading" class="section-title text-center mb-2">Маєте питання, побажання або хочете забронювати місце для особливої події?</h2>
+          <p class="text-center mb-4" style="color:#5a4030; font-size:0.9rem;">
+            Відповідаємо протягом кількох годин. Для термінових питань — телефонуйте або пишіть у Telegram. Ми також раді приймати замовлення на корпоративні заходи та приватні вечірки.
+          </p>
+
+          <form id="contactForm" action="#" method="post" novalidate>
+            <div class="mb-3">
+              <label for="name" class="form-label">Ваше ім'я</label>
+              <input type="text" class="form-control" id="name" name="name" autocomplete="name" placeholder="Марія Іваненко" required>
+            </div>
+            <div class="mb-3">
+              <label for="contact" class="form-label">Email або телефон</label>
+              <input type="text" inputmode="email" class="form-control" id="contact" name="contact" autocomplete="email" placeholder="maria@email.com або +38 (067) ..." required>
+            </div>
+            <div class="mb-3">
+              <label for="subject" class="form-label">Тема</label>
+              <input type="text" class="form-control" id="subject" name="subject" autocomplete="off" placeholder="Бронювання, питання, відгук..." required>
+            </div>
+            <div class="mb-4">
+              <label for="message" class="form-label">Повідомлення</label>
+              <textarea class="form-control" id="message" name="message" rows="5" placeholder="Ваше повідомлення..." required></textarea>
+            </div>
+            <div class="text-center">
+              <button type="submit" class="btn btn-submit">Надіслати повідомлення</button>
+            </div>
+            <div id="formSuccess" class="alert mt-3 text-center" style="display:none; background:#d4edda; color:#155724; border-radius:8px; padding:0.8rem;">
+              Дякуємо! Ваше повідомлення надіслано. Ми зв'яжемось з вами найближчим часом.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <p class="mb-0">&copy; 2025 <a href="index.html">Macmillan Cafe</a>. Всі права захищені.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  document.getElementById('contactForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var contact = document.getElementById('contact').value.trim();
+    var subject = document.getElementById('subject').value.trim();
+    var message = document.getElementById('message').value.trim();
+    if (!name || !contact || !subject || !message) {
+      alert('Будь ласка, заповніть усі поля форми.');
+      return;
+    }
+    document.getElementById('formSuccess').style.display = 'block';
+    this.reset();
+    setTimeout(function() {
+      document.getElementById('formSuccess').style.display = 'none';
+    }, 5000);
+  });
+</script>
+</body>
+</html>

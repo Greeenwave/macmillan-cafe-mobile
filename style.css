@@ -1,0 +1,691 @@
+/* ===== MACMILLAN CAFE — GLOBAL STYLES ===== */
+
+:root {
+  --dark-bg: #1a0f07;
+  --dark-secondary: #2a1a0c;
+  --dark-card: #2e1e10;
+  --cream: #f5ede0;
+  --cream-light: #fdf8f2;
+  --brown: #3d1f0a;
+  --caramel: #c9a060;
+  --caramel-light: #e8c990;
+  --text-light: #f0e4d0;
+  --text-muted: #b09070;
+  --border-color: #4a2e18;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background-color: var(--dark-bg);
+  color: var(--text-light);
+  font-family: 'Georgia', serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  background-color: var(--dark-bg) !important;
+  border-bottom: 1px solid var(--border-color);
+  padding: 1rem 0;
+}
+
+.navbar-brand {
+  font-family: 'Georgia', serif;
+  font-size: 1.5rem;
+  color: var(--caramel) !important;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+}
+
+.navbar-nav .nav-link {
+  color: var(--text-light) !important;
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  padding: 0.4rem 1rem !important;
+  transition: color 0.2s;
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: var(--caramel) !important;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.navbar-toggler {
+  border-color: var(--border-color);
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28201,160,96,1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* ===== SECTIONS ===== */
+.section-cream {
+  background-color: var(--cream);
+  color: #2a1a0c;
+  padding: 3.5rem 0;
+}
+
+.section-dark {
+  background-color: var(--dark-secondary);
+  color: var(--text-light);
+  padding: 3.5rem 0;
+}
+
+.section-darker {
+  background-color: var(--dark-bg);
+  color: var(--text-light);
+  padding: 3.5rem 0;
+}
+
+/* ===== HEADINGS ===== */
+.section-title {
+  font-family: 'Georgia', serif;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: inherit;
+}
+
+.section-cream .section-title {
+  color: #2a1a0c;
+}
+
+/* ===== HERO BLOCK ===== */
+.hero-block {
+  background-color: var(--cream);
+  color: #2a1a0c;
+  padding: 3rem 0;
+}
+
+.hero-card {
+  background-color: var(--cream-light);
+  border-radius: 12px;
+  padding: 2.5rem;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+.hero-image {
+  border-radius: 12px;
+  object-fit: cover;
+  width: 100%;
+  height: 280px;
+}
+
+/* ===== CARDS ===== */
+.feature-card {
+  background-color: var(--cream-light);
+  border-radius: 10px;
+  padding: 1.5rem;
+  color: #2a1a0c;
+  height: 100%;
+  border: 1px solid #ddd;
+}
+
+.feature-card p {
+  font-size: 0.9rem;
+  margin: 0;
+  color: #4a3020;
+}
+
+/* ===== MENU TABS ===== */
+.menu-tabs .nav-link {
+  background-color: var(--cream-light);
+  color: #2a1a0c;
+  border-radius: 6px;
+  padding: 0.5rem 1.2rem;
+  margin-right: 0.4rem;
+  margin-bottom: 0.4rem;
+  border: 1px solid #ccc;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+
+.menu-tabs .nav-link.active,
+.menu-tabs .nav-link:hover {
+  background-color: var(--brown);
+  color: var(--caramel-light);
+  border-color: var(--brown);
+}
+
+.menu-item-card {
+  background-color: var(--cream-light);
+  border-radius: 10px;
+  padding: 1.2rem 1.5rem;
+  color: #2a1a0c;
+  border: 1px solid #ddd;
+  height: 100%;
+}
+
+.menu-item-card .item-title {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+}
+
+.menu-item-card .item-desc {
+  font-size: 0.85rem;
+  color: #5a4030;
+  margin-bottom: 0.5rem;
+}
+
+.menu-item-card .item-price {
+  font-size: 1rem;
+  font-weight: bold;
+  color: var(--brown);
+}
+
+.menu-tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  padding: 2px 8px;
+  border-radius: 20px;
+  background-color: var(--dark-card);
+  color: var(--caramel-light);
+  margin-right: 4px;
+  margin-top: 4px;
+}
+
+/* ===== ABOUT PAGE ===== */
+.team-card {
+  background-color: var(--cream-light);
+  border-radius: 10px;
+  padding: 1.5rem;
+  color: #2a1a0c;
+  text-align: center;
+  border: 1px solid #ddd;
+  height: 100%;
+}
+
+.team-card .team-name {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 0.2rem;
+}
+
+.team-card .team-role {
+  font-size: 0.85rem;
+  color: var(--brown);
+  font-style: italic;
+  margin-bottom: 0.8rem;
+}
+
+.team-card .team-bio {
+  font-size: 0.82rem;
+  color: #5a4030;
+}
+
+.value-card {
+  background-color: var(--cream-light);
+  border-radius: 10px;
+  padding: 1.5rem;
+  color: #2a1a0c;
+  border: 1px solid #ddd;
+  height: 100%;
+  font-size: 0.9rem;
+}
+
+/* ===== CONTACTS PAGE ===== */
+.contact-info-card {
+  background-color: var(--cream-light);
+  border-radius: 10px;
+  padding: 1.8rem;
+  color: #2a1a0c;
+  border: 1px solid #ddd;
+  height: 100%;
+}
+
+.contact-info-card h3 {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  color: var(--brown);
+}
+
+.contact-info-card p {
+  font-size: 0.88rem;
+  margin-bottom: 0.3rem;
+  color: #3a2010;
+}
+
+.social-card {
+  background-color: var(--cream-light);
+  border-radius: 10px;
+  padding: 1.5rem 1.8rem;
+  color: #2a1a0c;
+  border: 1px solid #ddd;
+  margin-top: 1rem;
+}
+
+.social-card h3 {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 0.8rem;
+  color: var(--brown);
+}
+
+.social-icon {
+  width: 36px;
+  height: 36px;
+  background-color: var(--brown);
+  border-radius: 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 8px;
+  color: var(--caramel-light);
+  font-weight: bold;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.social-icon:hover {
+  background-color: var(--caramel);
+  color: var(--brown);
+}
+
+.map-placeholder {
+  width: 100%;
+  height: 100%;
+  min-height: 260px;
+  border-radius: 10px;
+  background-color: #d4c8b8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #ccc;
+  overflow: hidden;
+}
+
+.map-placeholder iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 280px;
+  border: none;
+  border-radius: 10px;
+}
+
+/* ===== FORM ===== */
+.contact-form-section {
+  background-color: var(--cream);
+  color: #2a1a0c;
+  padding: 3rem 0;
+}
+
+.form-label {
+  font-size: 0.9rem;
+  color: #3a2010;
+  font-weight: 500;
+}
+
+.form-control {
+  background-color: var(--cream-light);
+  border: 1px solid #c0a880;
+  color: #2a1a0c;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.form-control:focus {
+  background-color: #fff;
+  border-color: var(--brown);
+  box-shadow: 0 0 0 0.2rem rgba(61,31,10,0.15);
+  color: #2a1a0c;
+}
+
+.form-control::placeholder {
+  color: #a08060;
+  font-style: italic;
+}
+
+.btn-submit {
+  background-color: var(--brown);
+  color: var(--caramel-light);
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem 2.5rem;
+  font-size: 1rem;
+  font-family: 'Georgia', serif;
+  transition: background 0.2s;
+}
+
+.btn-submit:hover {
+  background-color: #5a2e10;
+  color: var(--caramel-light);
+}
+
+/* ===== FOOTER ===== */
+footer {
+  flex-shrink: 0;
+  background-color: var(--dark-secondary);
+  color: var(--text-muted);
+  border-top: 1px solid var(--border-color);
+  padding: 1.2rem 0;
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+footer a {
+  color: var(--caramel);
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* ===== SPECIALIZATION ===== */
+.spec-text {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: #3a2010;
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 991px) {
+  .section-title { font-size: 1.6rem; }
+  .hero-image { height: 220px; }
+}
+
+/* ============================================
+   MOBILE STYLES — Extra Small (<576px) & Small (≥576px)
+   Лабораторна робота №5 — мобільна версія
+   ============================================ */
+
+/* --- Загальні мобільні правила --- */
+@media screen and (max-width: 575px) {
+
+  /* Мінімальний розмір шрифту 12px скрізь */
+  body {
+    font-size: 14px;
+  }
+
+  /* Контейнер без горизонтального скролу */
+  .container, .container-fluid {
+    overflow-x: hidden;
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  /* Секції — менші відступи */
+  .section-cream,
+  .section-dark,
+  .section-darker {
+    padding: 2rem 0;
+  }
+
+  .hero-block {
+    padding: 1.5rem 0;
+  }
+
+  .contact-form-section {
+    padding: 2rem 0;
+  }
+
+  /* Заголовки секцій */
+  .section-title {
+    font-size: 1.4rem;
+    margin-bottom: 0.8rem;
+  }
+
+  /* ---- NAVBAR мобільна ---- */
+  .navbar {
+    padding: 0.7rem 0;
+  }
+
+  .navbar-brand {
+    font-size: 1.3rem;
+  }
+
+  /* Бургер-меню — збільшений тап-таргет */
+  .navbar-toggler {
+    padding: 0.5rem 0.7rem;
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  /* Пункти меню у мобільному дропдауні */
+  .navbar-nav .nav-link {
+    font-size: 1rem;
+    padding: 0.8rem 1rem !important;
+    border-bottom: 1px solid var(--border-color);
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+  }
+
+  .navbar-nav .nav-item:last-child .nav-link {
+    border-bottom: none;
+  }
+
+  /* ---- HERO блок ---- */
+  .hero-card {
+    padding: 1.2rem;
+    border-radius: 8px;
+  }
+
+  /* Фото на мобільному — повна ширина, менша висота */
+  .hero-image {
+    height: 200px;
+    border-radius: 8px;
+    margin-top: 1rem;
+  }
+
+  /* ---- КАРТКИ ПЕРЕВАГ — 1 колонка ---- */
+  .feature-card {
+    padding: 1.2rem;
+    margin-bottom: 0;
+  }
+
+  .feature-card h3 {
+    font-size: 1rem !important;
+  }
+
+  .feature-card p {
+    font-size: 0.9rem;
+  }
+
+  /* ---- МЕНЮ — таби ---- */
+  .menu-tabs {
+    flex-wrap: nowrap !important;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 4px;
+  }
+
+  .menu-tabs::-webkit-scrollbar {
+    display: none;
+  }
+
+  .menu-tabs .nav-link {
+    white-space: nowrap;
+    font-size: 0.85rem;
+    padding: 0.55rem 0.9rem;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+
+  /* Картки меню — 1 колонка */
+  .menu-item-card {
+    padding: 1rem 1.1rem;
+    flex-direction: column !important;
+  }
+
+  .menu-item-card .item-title {
+    font-size: 1rem;
+  }
+
+  .menu-item-card .item-desc {
+    font-size: 0.82rem;
+  }
+
+  .menu-item-card .item-price {
+    margin-left: 0 !important;
+    margin-top: 0.5rem;
+    font-size: 1rem;
+  }
+
+  /* ---- КОМАНДА — 1 колонка ---- */
+  .team-card {
+    padding: 1.2rem;
+  }
+
+  .team-card .team-name {
+    font-size: 1rem;
+  }
+
+  /* ---- ЦІННОСТІ — 1 колонка ---- */
+  .value-card {
+    padding: 1.2rem;
+    font-size: 0.88rem;
+  }
+
+  /* ---- КОНТАКТИ ---- */
+  .contact-info-card {
+    padding: 1.2rem;
+  }
+
+  .contact-info-card p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+  }
+
+  /* Телефон — активний елемент, великий тап-таргет */
+  .phone-link {
+    display: inline-block;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: var(--brown) !important;
+    text-decoration: none;
+    padding: 0.4rem 0;
+    min-height: 44px;
+    line-height: 44px;
+  }
+
+  .phone-link:hover {
+    color: var(--caramel) !important;
+    text-decoration: underline;
+  }
+
+  /* Карта — менша висота */
+  .map-placeholder,
+  .map-placeholder iframe {
+    min-height: 220px;
+  }
+
+  /* Соціальні іконки — більший тап-таргет */
+  .social-icon {
+    width: 44px;
+    height: 44px;
+    font-size: 1rem;
+    margin-right: 10px;
+  }
+
+  .social-card {
+    padding: 1.2rem;
+    margin-top: 0.8rem;
+  }
+
+  /* ---- ФОРМА — максимально коротка ---- */
+  .form-control {
+    font-size: 16px; /* запобігає зуму на iOS */
+    min-height: 44px;
+    padding: 0.6rem 0.8rem;
+  }
+
+  textarea.form-control {
+    min-height: 100px;
+  }
+
+  .form-label {
+    font-size: 0.88rem;
+  }
+
+  .btn-submit {
+    width: 100%;
+    min-height: 48px;
+    font-size: 1rem;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+  }
+
+  /* ---- ФУТЕР ---- */
+  footer {
+    padding: 1rem 0;
+    font-size: 0.8rem;
+  }
+
+  /* ---- SPEC TEXT ---- */
+  .spec-text {
+    font-size: 0.9rem;
+    line-height: 1.7;
+    padding: 0 0.5rem;
+  }
+}
+
+/* --- Small: ≥576px і <768px --- */
+@media screen and (min-width: 576px) and (max-width: 767px) {
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .hero-image {
+    height: 240px;
+  }
+
+  .menu-tabs .nav-link {
+    font-size: 0.88rem;
+    padding: 0.5rem 1rem;
+    min-height: 44px;
+  }
+
+  .navbar-nav .nav-link {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    padding: 0.7rem 1rem !important;
+  }
+
+  .form-control {
+    font-size: 16px;
+    min-height: 44px;
+  }
+
+  .btn-submit {
+    width: 100%;
+    min-height: 48px;
+  }
+
+  .phone-link {
+    display: inline-block;
+    font-size: 1.05rem;
+    font-weight: bold;
+    color: var(--brown) !important;
+    text-decoration: none;
+    min-height: 44px;
+    line-height: 44px;
+  }
+}
+
+/* --- Утиліта: забороняємо горизонтальний скрол на всьому сайті --- */
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}

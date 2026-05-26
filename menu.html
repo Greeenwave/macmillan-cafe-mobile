@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Меню кафе Macmillan — авторська кава, чаї, десерти, їжа та напої. Все готується свіжо з локальних продуктів.">
+  <title>Macmillan — Меню</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">Macmillan</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Відкрити меню">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Головна</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">Про бренд</a></li>
+        <li class="nav-item"><a class="nav-link active" href="menu.html">Меню</a></li>
+        <li class="nav-item"><a class="nav-link" href="contacts.html">Контакти</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+  <section class="section-cream text-center" aria-labelledby="menu-heading">
+    <div class="container">
+      <h1 id="menu-heading" class="section-title">Меню «Macmillan»</h1>
+      <p style="color:#5a4030; font-size:0.95rem;">Все готується свіжо. Все — з локальних продуктів. Все — з любов'ю.</p>
+    </div>
+  </section>
+
+  <section class="section-cream pt-0" aria-label="Розділи меню">
+    <div class="container">
+
+      <ul class="nav menu-tabs mb-4 flex-wrap" id="menuTabs" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="tab-coffee" data-bs-toggle="tab" data-bs-target="#coffee" type="button" role="tab" aria-controls="coffee" aria-selected="true">Кава</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="tab-alt" data-bs-toggle="tab" data-bs-target="#alt" type="button" role="tab" aria-controls="alt" aria-selected="false">Альтернативи</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="tab-food" data-bs-toggle="tab" data-bs-target="#food" type="button" role="tab" aria-controls="food" aria-selected="false">Їжа</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="tab-desserts" data-bs-toggle="tab" data-bs-target="#desserts" type="button" role="tab" aria-controls="desserts" aria-selected="false">Десерти</button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="tab-drinks" data-bs-toggle="tab" data-bs-target="#drinks" type="button" role="tab" aria-controls="drinks" aria-selected="false">Напої</button>
+        </li>
+      </ul>
+
+      <div class="tab-content" id="menuTabContent">
+
+        <div class="tab-pane fade show active" id="coffee" role="tabpanel" aria-labelledby="tab-coffee">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <div class="menu-item-card d-flex justify-content-between align-items-start">
+                <div>
+                  <div class="item-title">Еспресо</div>
+                  <div class="item-desc">Класичний подвійний шот на авторському бленді. Густий, насичений, ароматний.</div>
+                  <span class="menu-tag">Класика</span>
+                </div>
+                <div class="item-price ms-3">65 ₴</div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="menu-item-card d-flex justify-content-between align-items-start">
+                <div>
+                  <div class="item-title">Флет Вайт</div>
+                  <div class="item-desc">Подвійний ристрето з оксамитовим мікропінним молоком. Щільний та кремовий.</div>
+                  <span class="menu-tag">Бестселер</span>
+                </div>
+                <div class="item-price ms-3">85 ₴</div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="menu-item-card d-flex justify-content-between align-items-start">
+                <div>
+                  <div class="item-title">Капучіно</div>
+                  <div class="item-desc">Еспресо, гаряче молоко та щільна молочна піна. Класика у найкращому виконанні.</div>
+                  <span class="menu-tag">Класика</span>
+                </div>
+                <div class="item-price ms-3">80 ₴</div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="menu-item-card d-flex justify-content-between align-items-start">
+                <div>
+                  <div class="item-title">Горіховий Лате</div>
+                  <div class="item-desc">Авторський напій із сиропом пражених горіхів, тонкою сіллю та карамельною нотою.</div>
+                  <span class="menu-tag">Сезонний</span><span class="menu-tag">Авторський</span>
+                </div>
+                <div class="item-price ms-3">110 ₴</div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="menu-item-card d-flex justify-content-between align-items-start">
+                <div>
+                  <div class="item-title">Айс Ламме</div>
+                  <div class="item-desc">Двох шотний еспресо, холодне молоко та лід. Ідеально освіжає влітку.</div>
+                  <span class="menu-tag">Холодний</span>
+                </div>
+                <div class="item-price ms-3">95 ₴</div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="menu-item-card d-flex justify-content-between align-items-start">
+                <div>
+                  <div class="item-title">Cold Brew</div>
+                  <div class="item-desc">18-годинна холодна екстракція. Гладкий, без кислотності, з шоколадним фінішем.</div>
+                  <span class="menu-tag">Холодний</span><span class="menu-tag">Без молока</span>
+                </div>
+                <div class="item-price ms-3">105 ₴</div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="menu-item-card d-flex justify-content-between align-items-start">
+                <div>
+                  <div class="item-title">Магічний Матча-Еспресо</div>
+                  <div class="item-desc">Церемоніальний матча зустрічається з еспресо. Подається шарами з вівсяним молоком.</div>
+                  <span class="menu-tag">Авторський</span>
+                </div>
+                <div class="item-price ms-3">125 ₴</div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="menu-item-card d-flex justify-content-between align-items-start">
+                <div>
+                  <div class="item-title">Фільтр-кава V60</div>
+                  <div class="item-desc">Ручне заварювання методом пуровер. Щотижня нове зерно з різних мікролотів.</div>
+                  <span class="menu-tag">Щотижня нове</span>
+                </div>
+                <div class="item-price ms-3">90 ₴</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="alt" role="tabpanel" aria-labelledby="tab-alt">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <div class="menu-item-card d-flex justify-content-between align-items-start">
+                <div>
+                  <div class="item-title">Церемоніальний Матча</div>
+                  <div class="item-desc">Японський церемоніальний матча з вівсяним або мигдальним молоком.</div>
+                  <span class="menu-tag">Без кофеїну</span>
+                </div>
+                <div class="item-price ms-3">105 ₴</div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="menu-item-card d-flex justify-content-between align-items-start">
+                <div>
+                  <div class="item-title">Рожевий Лате</div>
+                  <div class="item-desc">Адаптоген з рожевою сіллю, трояндою та кокосовим молоком.</div>
+                  <span class="menu-tag">Адаптоген</span><span class="menu-tag">Веган</span>
+                </div>
+                <div class="item-price ms-3">115 ₴</div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="menu-item-card d-flex justify-content-between align-items-start">
+                <div>
+                  <div class="item-title">Чайний Латте Масала</div>
+                  <div class="item-desc">Чорний чай, імбир, кориця, кардамон та мускатний горіх зі збитим молоком.</div>
+                  <span class="menu-tag">Пряний</span>
+                </div>
+                <div class="item-price ms-3">95 ₴</div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="menu-item-card d-flex justify-content-between align-items-start">
+                <div>
+                  <div class="item-title">Місячний Лате</div>
+                  <div class="item-desc">Куркума, ашваганда, перець та тепле молоко. Ідеальний вечірній напій.</div>
+                  <span class="menu-tag">Без кофеїну</span>
+                </div>
+                <div class="item-price ms-3">110 ₴</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="food" role="tabpanel" aria-labelledby="tab-food">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <div class="menu-item-card d-flex justify-content-between align-items-start">
+                <div>
+                  <div class="item-title">Масляний Круасан</div>
+                  <div class="item-desc">Приготований з нуля, з французьким листковим тістом та вершковим маслом.</div>
+                  <span class="menu-tag">Щоденна випічка</span>
+                </div>
+                <div class="item-price ms-3">75 ₴</div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="menu-item-card d-flex justify-content-between align-items-start">
+                <div>
+                  <div class="item-title">Яйця Бенедикт</div>
+                  <div class="item-desc">Пашот на тості бріош, шинка прошутто, голландський соус та свіжа зелень.</div>
+                  <span class="menu-tag">Сніданок</span><span class="menu-tag">Хіт</span>
+                </div>
+                <div class="item-price ms-3">245 ₴</div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="menu-item-card d-flex justify-content-between align-items-start">
+                <div>
+                  <div class="item-title">Боул з Кіноа</div>
+                  <div class="item-desc">Кіноа, авокадо, смажений нут, огірок, редис, тахіні-дрессінг та кунжут.</div>
+                  <span class="menu-tag">Веган</span><span class="menu-tag">GF</span>
+                </div>
+                <div class="item-price ms-3">285 ₴</div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="menu-item-card d-flex justify-content-between align-items-start">
+                <div>
+                  <div class="item-title">Кіш з Лососем</div>
+                  <div class="item-desc">Відкритий пиріг зі слабосоленим лососем, вершковим сиром та кропом.</div>
+                  <span class="menu-tag">Ланч</span>
+                </div>
+                <div class="item-price ms-3">195 ₴</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="desserts" role="tabpanel" aria-labelledby="tab-desserts">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <div class="menu-item-card d-flex justify-content-between align-items-start">
+                <div>
+                  <div class="item-title">Торт «Горіхова Гілка»</div>
+                  <div class="item-desc">Авторський торт з горіховим бісквітом, карамельним кремом та глазур'ю джандуя.</div>
+                  <span class="menu-tag">Фірмовий</span>
+                </div>
+                <div class="item-price ms-3">175 ₴</div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="menu-item-card d-flex justify-content-between align-items-start">
+                <div>
+                  <div class="item-title">Брауні з Флер-де-Сель</div>
+                  <div class="item-desc">Шоколад 72%, масло, борошно та морська сіль. Щільний і вологий.</div>
+                  <span class="menu-tag">Без глютену</span>
+                </div>
+                <div class="item-price ms-3">120 ₴</div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="menu-item-card d-flex justify-content-between align-items-start">
+                <div>
+                  <div class="item-title">Тарталетка з Ягодами</div>
+                  <div class="item-desc">Крихке тісто, крем патіс'єр та свіжі сезонні ягоди від локального фермера.</div>
+                  <span class="menu-tag">Сезонний</span>
+                </div>
+                <div class="item-price ms-3">145 ₴</div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="menu-item-card d-flex justify-content-between align-items-start">
+                <div>
+                  <div class="item-title">Крем-Брюле</div>
+                  <div class="item-desc">Класичний французький десерт з ваніллю Мадагаскар та хрусткою карамельною скоринкою.</div>
+                  <span class="menu-tag">Класика</span>
+                </div>
+                <div class="item-price ms-3">155 ₴</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-pane fade" id="drinks" role="tabpanel" aria-labelledby="tab-drinks">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <div class="menu-item-card d-flex justify-content-between align-items-start">
+                <div>
+                  <div class="item-title">Лимонад з Базиліком</div>
+                  <div class="item-desc">Свіжий лимонний сік, базилік, мед та газована вода.</div>
+                  <span class="menu-tag">Авторський</span>
+                </div>
+                <div class="item-price ms-3">95 ₴</div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="menu-item-card d-flex justify-content-between align-items-start">
+                <div>
+                  <div class="item-title">Смузі «Ягідний Ліс»</div>
+                  <div class="item-desc">Чорниця, малина, банан, мигдальне молоко та лляне насіння.</div>
+                  <span class="menu-tag">Веган</span>
+                </div>
+                <div class="item-price ms-3">145 ₴</div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="menu-item-card d-flex justify-content-between align-items-start">
+                <div>
+                  <div class="item-title">Свіжий Сік</div>
+                  <div class="item-desc">Апельсин, морква та імбир — або будь-яка комбінація на ваш смак.</div>
+                  <span class="menu-tag">Fresh</span>
+                </div>
+                <div class="item-price ms-3">120 ₴</div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="menu-item-card d-flex justify-content-between align-items-start">
+                <div>
+                  <div class="item-title">Каркаде з М'ятою</div>
+                  <div class="item-desc">Холодний квітковий чай каркаде зі свіжою м'ятою та медом.</div>
+                  <span class="menu-tag">Без кофеїну</span>
+                </div>
+                <div class="item-price ms-3">85 ₴</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <p class="mb-0">&copy; 2025 <a href="index.html">Macmillan Cafe</a>. Всі права захищені.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
